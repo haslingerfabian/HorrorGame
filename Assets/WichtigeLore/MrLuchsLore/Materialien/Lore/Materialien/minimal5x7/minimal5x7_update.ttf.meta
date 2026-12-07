@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: ad61573fe3c9c424894284f9f28307e7
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Minimal5x7
+  fontNames:
+  - Minimal5x7
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 194d93b602f104141b2df003bd2aa4ce, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
