@@ -81,3 +81,5 @@ crashlytics-build.properties
 # Local backups and sound tests
 /Backup_vor_Claude*/
 /_SoundTests/
+
+/_Unbenutzt/

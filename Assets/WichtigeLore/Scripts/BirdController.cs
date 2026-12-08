@@ -16,6 +16,7 @@ public class BirdController : MonoBehaviour
     private void Start()
     {
         startingPosition = new Vector3(transform.position.x, transform.position.y, transform.position.z);
+        LightBeamController.Add(gameObject, Color.red, 1.5f);
         Debug.Log(startingPosition);    
     }
 

@@ -74,6 +74,13 @@ public class SpinoController : MonoBehaviour
         ambientAudioSource = SpinoAmbientAudioSource.GetComponent<AudioSource>();
         rb = GetComponent<Rigidbody>();
 
+        if (agent != null && spinoSpawnPoint != null)
+        {
+            agent.enabled = false;
+            agent.enabled = true;
+            agent.Warp(spinoSpawnPoint.transform.position);
+        }
+
         GameObject npcZone = GameObject.FindGameObjectWithTag("SafeZone");
         if (npcZone != null) safeZoneNPC = npcZone.GetComponent<SafeZoneController>();
         GameObject spawnZone = GameObject.FindGameObjectWithTag("SafeZoneSpawn");

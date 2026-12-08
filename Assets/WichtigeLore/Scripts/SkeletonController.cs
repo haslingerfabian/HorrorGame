@@ -42,6 +42,7 @@ public class SkeletonController : MonoBehaviour
     {
         spino.SetActive(false);
         objectToScarePlayer.SetActive(false);
+        LightBeamController.Add(gameObject, new Color(1f, 0.85f, 0.1f), 3f);
     }
 
     private void OnEnable()
